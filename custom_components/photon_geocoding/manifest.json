@@ -1,7 +1,9 @@
 {
   "domain": "photon_geocoding",
   "name": "Photon Geocoding",
-  "codeowners": ["@adromir"],
+  "codeowners": [
+    "@adromir"
+  ],
   "config_flow": true,
   "documentation": "https://github.com/adromir/ha-photon-geocoding",
   "integration_type": "service",
