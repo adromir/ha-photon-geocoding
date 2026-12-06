@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Photon インスタンスに接続する",
+        "description": "Home Assistant を既存の Photon ジオコーディング サーバー (パブリックまたはセルフホスト) に接続します。",
+        "data": {
+          "base_url": "PhotonサーバーのURL",
+          "language": "優先言語",
+          "radius": "検索半径 (km)",
+          "tracked_entities": "追跡対象の人物/デバイス追跡エンティティ",
+          "scan_interval": "更新間隔 (秒)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "有効な http:// または https:// URL を入力してください。",
+      "cannot_connect": "構成された Photon インスタンスにアクセスできません。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Photon ジオコーディング オプション",
+        "data": {
+          "base_url": "PhotonサーバーのURL",
+          "language": "優先言語",
+          "radius": "検索半径 (km)",
+          "tracked_entities": "追跡対象の人物/デバイス追跡エンティティ",
+          "scan_interval": "更新間隔 (秒)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "有効な http:// または https:// URL を入力してください。",
+      "cannot_connect": "構成された Photon インスタンスにアクセスできません。"
+    }
+  }
+}

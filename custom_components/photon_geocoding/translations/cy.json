@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Cysylltwch â Photon Instance",
+        "description": "Cysylltu Cynorthwy-ydd Cartref â gweinydd geogodio Photon presennol (cyhoeddus neu hunangynhaliol).",
+        "data": {
+          "base_url": "URL Gweinydd Ffoton",
+          "language": "Dewis Iaith",
+          "radius": "Chwilio Radiws (km)",
+          "tracked_entities": "Endidau Tracio Person / Dyfais",
+          "scan_interval": "Cyfnod Diweddaru (eiliadau)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Rhowch http:// neu https:// URL dilys.",
+      "cannot_connect": "Methu cyrraedd yr enghraifft Photon wedi'i ffurfweddu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsiynau Geocodio Ffoton",
+        "data": {
+          "base_url": "URL Gweinydd Ffoton",
+          "language": "Dewis Iaith",
+          "radius": "Chwilio Radiws (km)",
+          "tracked_entities": "Endidau Tracio Person / Dyfais",
+          "scan_interval": "Cyfnod Diweddaru (eiliadau)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Rhowch http:// neu https:// URL dilys.",
+      "cannot_connect": "Methu cyrraedd yr enghraifft Photon wedi'i ffurfweddu."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Opret forbindelse til Photon Instance",
+        "description": "Forbind Home Assistant til en eksisterende Photon geokodningsserver (offentlig eller selv-hostet).",
+        "data": {
+          "base_url": "Foton server URL",
+          "language": "Foretrukken sprog",
+          "radius": "Søgeradius (km)",
+          "tracked_entities": "Sporet person/enhedssporingsenheder",
+          "scan_interval": "Opdateringsinterval (sekunder)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Indtast venligst en gyldig http:// eller https:// URL.",
+      "cannot_connect": "Kan ikke nå den konfigurerede Photon-instans."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Indstillinger for foton geokodning",
+        "data": {
+          "base_url": "Foton server URL",
+          "language": "Foretrukken sprog",
+          "radius": "Søgeradius (km)",
+          "tracked_entities": "Sporet person/enhedssporingsenheder",
+          "scan_interval": "Opdateringsinterval (sekunder)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Indtast venligst en gyldig http:// eller https:// URL.",
+      "cannot_connect": "Kan ikke nå den konfigurerede Photon-instans."
+    }
+  }
+}

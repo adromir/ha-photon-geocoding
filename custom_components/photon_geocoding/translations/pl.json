@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Połącz się z instancją Photon",
+        "description": "Połącz Home Assistant z istniejącym serwerem geokodującym Photon (publicznym lub hostowanym na własnym serwerze).",
+        "data": {
+          "base_url": "Adres URL serwera Photon",
+          "language": "Preferowany język",
+          "radius": "Promień wyszukiwania (km)",
+          "tracked_entities": "Śledzone jednostki/obiekty śledzące urządzenia",
+          "scan_interval": "Interwał aktualizacji (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Wprowadź prawidłowy adres URL http:// lub https://.",
+      "cannot_connect": "Nie można połączyć się ze skonfigurowaną instancją Photon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje geokodowania Photon",
+        "data": {
+          "base_url": "Adres URL serwera Photon",
+          "language": "Preferowany język",
+          "radius": "Promień wyszukiwania (km)",
+          "tracked_entities": "Śledzone jednostki/obiekty śledzące urządzenia",
+          "scan_interval": "Interwał aktualizacji (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Wprowadź prawidłowy adres URL http:// lub https://.",
+      "cannot_connect": "Nie można połączyć się ze skonfigurowaną instancją Photon."
+    }
+  }
+}

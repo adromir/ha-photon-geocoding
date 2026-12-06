@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Maak verbinding met Photon-instantie",
+        "description": "Verbind Home Assistant met een bestaande Photon-geocoderingsserver (openbaar of zelfgehost).",
+        "data": {
+          "base_url": "URL van de fotonserver",
+          "language": "Voorkeurstaal",
+          "radius": "Zoekradius (km)",
+          "tracked_entities": "Getraceerde persoon/apparaattracker-entiteiten",
+          "scan_interval": "Update-interval (seconden)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Voer een geldige http:// of https:// URL in.",
+      "cannot_connect": "Kan de geconfigureerde Photon-instantie niet bereiken."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Foton-geocoderingsopties",
+        "data": {
+          "base_url": "URL van de fotonserver",
+          "language": "Voorkeurstaal",
+          "radius": "Zoekradius (km)",
+          "tracked_entities": "Getraceerde persoon/apparaattracker-entiteiten",
+          "scan_interval": "Update-interval (seconden)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Voer een geldige http:// of https:// URL in.",
+      "cannot_connect": "Kan de geconfigureerde Photon-instantie niet bereiken."
+    }
+  }
+}

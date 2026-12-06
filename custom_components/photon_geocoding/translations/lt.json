@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Prisijunkite prie Photon Instance",
+        "description": "Prijunkite „Home Assistant“ prie esamo „Photon“ geokodavimo serverio (viešojo arba priglobto).",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Pageidaujama kalba",
+          "radius": "Paieškos spindulys (km)",
+          "tracked_entities": "Stebimi asmens / įrenginio sekimo subjektai",
+          "scan_interval": "Atnaujinimo intervalas (sekundėmis)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Įveskite tinkamą http:// arba https:// URL.",
+      "cannot_connect": "Nepavyko pasiekti sukonfigūruoto „Photon“ egzemplioriaus."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Fotonų geokodavimo parinktys",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Pageidaujama kalba",
+          "radius": "Paieškos spindulys (km)",
+          "tracked_entities": "Stebimi asmens / įrenginio sekimo subjektai",
+          "scan_interval": "Atnaujinimo intervalas (sekundėmis)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Įveskite tinkamą http:// arba https:// URL.",
+      "cannot_connect": "Nepavyko pasiekti sukonfigūruoto „Photon“ egzemplioriaus."
+    }
+  }
+}

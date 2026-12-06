@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "התחבר למופע Photon",
+        "description": "חבר את ה-Home Assistant לשרת קידוד גיאוגרפי קיים של Photon (ציבורי או מארח עצמי).",
+        "data": {
+          "base_url": "כתובת אתר של שרת פוטון",
+          "language": "שפה מועדפת",
+          "radius": "רדיוס חיפוש (ק\"מ)",
+          "tracked_entities": "ישויות מעקב אחר אדם / מכשיר",
+          "scan_interval": "מרווח עדכון (שניות)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "אנא הזן כתובת http:// או https:// חוקית.",
+      "cannot_connect": "לא ניתן להגיע למופע הפוטון שהוגדר."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "אפשרויות קידוד גיאוגרפי של פוטון",
+        "data": {
+          "base_url": "כתובת אתר של שרת פוטון",
+          "language": "שפה מועדפת",
+          "radius": "רדיוס חיפוש (ק\"מ)",
+          "tracked_entities": "ישויות מעקב אחר אדם / מכשיר",
+          "scan_interval": "מרווח עדכון (שניות)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "אנא הזן כתובת http:// או https:// חוקית.",
+      "cannot_connect": "לא ניתן להגיע למופע הפוטון שהוגדר."
+    }
+  }
+}

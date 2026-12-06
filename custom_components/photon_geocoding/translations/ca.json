@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connecteu-vos a la instància de fotons",
+        "description": "Connecteu Home Assistant a un servidor de geocodificació Photon existent (públic o allotjat).",
+        "data": {
+          "base_url": "URL del servidor de fotons",
+          "language": "Idioma preferit",
+          "radius": "Radi de cerca (km)",
+          "tracked_entities": "Entitats de seguiment de persones/dispositius de seguiment",
+          "scan_interval": "Interval d'actualització (segons)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Introduïu un URL http:// o https:// vàlid.",
+      "cannot_connect": "No es pot arribar a la instància de Photon configurada."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcions de geocodificació de fotons",
+        "data": {
+          "base_url": "URL del servidor de fotons",
+          "language": "Idioma preferit",
+          "radius": "Radi de cerca (km)",
+          "tracked_entities": "Entitats de seguiment de persones/dispositius de seguiment",
+          "scan_interval": "Interval d'actualització (segons)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Introduïu un URL http:// o https:// vàlid.",
+      "cannot_connect": "No es pot arribar a la instància de Photon configurada."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "连接到 Photon 实例",
+        "description": "将 Home Assistant 连接到现有的 Photon 地理编码服务器（公共或自托管）。",
+        "data": {
+          "base_url": "光子服务器 URL",
+          "language": "首选语言",
+          "radius": "搜索半径（公里）",
+          "tracked_entities": "被跟踪的人/设备跟踪器实体",
+          "scan_interval": "更新间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "请输入有效的 http:// 或 https:// URL。",
+      "cannot_connect": "无法访问已配置的 Photon 实例。"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "光子地理编码选项",
+        "data": {
+          "base_url": "光子服务器 URL",
+          "language": "首选语言",
+          "radius": "搜索半径（公里）",
+          "tracked_entities": "被跟踪的人/设备跟踪器实体",
+          "scan_interval": "更新间隔（秒）"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "请输入有效的 http:// 或 https:// URL。",
+      "cannot_connect": "无法访问已配置的 Photon 实例。"
+    }
+  }
+}

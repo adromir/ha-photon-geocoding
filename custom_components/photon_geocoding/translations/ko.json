@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Photon 인스턴스에 연결",
+        "description": "Home Assistant를 기존 Photon 지오코딩 서버(공용 또는 자체 호스팅)에 연결합니다.",
+        "data": {
+          "base_url": "Photon 서버 URL",
+          "language": "선호하는 언어",
+          "radius": "검색 반경(km)",
+          "tracked_entities": "추적된 사람/장치 추적기 개체",
+          "scan_interval": "업데이트 간격(초)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "유효한 http:// 또는 https:// URL을 입력하세요.",
+      "cannot_connect": "구성된 Photon 인스턴스에 연결할 수 없습니다."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "광자 지오코딩 옵션",
+        "data": {
+          "base_url": "Photon 서버 URL",
+          "language": "선호하는 언어",
+          "radius": "검색 반경(km)",
+          "tracked_entities": "추적된 사람/장치 추적기 개체",
+          "scan_interval": "업데이트 간격(초)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "유효한 http:// 또는 https:// URL을 입력하세요.",
+      "cannot_connect": "구성된 Photon 인스턴스에 연결할 수 없습니다."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ceangail le Foton Instance",
+        "description": "Ceangail Cúntóir Baile le freastalaí geochódaithe Photon atá ann cheana féin (poiblí nó féin-óstach).",
+        "data": {
+          "base_url": "URL Freastalaí Photon",
+          "language": "Rogha Teanga",
+          "radius": "Ga Cuardaigh (km)",
+          "tracked_entities": "Aonáin Rianaithe Duine / Gléas",
+          "scan_interval": "Eatramh Nuashonraithe (soicindí)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Cuir isteach URL bailí http:// nó https://.",
+      "cannot_connect": "Ní féidir an ásc Photon cumraithe a bhaint amach."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Roghanna Geochódaithe Fótóin",
+        "data": {
+          "base_url": "URL Freastalaí Photon",
+          "language": "Rogha Teanga",
+          "radius": "Ga Cuardaigh (km)",
+          "tracked_entities": "Aonáin Rianaithe Duine / Gléas",
+          "scan_interval": "Eatramh Nuashonraithe (soicindí)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Cuir isteach URL bailí http:// nó https://.",
+      "cannot_connect": "Ní féidir an ásc Photon cumraithe a bhaint amach."
+    }
+  }
+}

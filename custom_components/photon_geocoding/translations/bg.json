@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Свържете се с Photon Instance",
+        "description": "Свържете Home Assistant към съществуващ сървър за геокодиране на Photon (публичен или самостоятелно хостван).",
+        "data": {
+          "base_url": "URL адрес на Photon Server",
+          "language": "Предпочитан език",
+          "radius": "Радиус на търсене (км)",
+          "tracked_entities": "Обекти на проследявано лице/устройство",
+          "scan_interval": "Интервал на актуализиране (секунди)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Моля, въведете валиден http:// или https:// URL.",
+      "cannot_connect": "Не може да се достигне до конфигурирания екземпляр на Photon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Опции за фотонно геокодиране",
+        "data": {
+          "base_url": "URL адрес на Photon Server",
+          "language": "Предпочитан език",
+          "radius": "Радиус на търсене (км)",
+          "tracked_entities": "Обекти на проследявано лице/устройство",
+          "scan_interval": "Интервал на актуализиране (секунди)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Моля, въведете валиден http:// или https:// URL.",
+      "cannot_connect": "Не може да се достигне до конфигурирания екземпляр на Photon."
+    }
+  }
+}

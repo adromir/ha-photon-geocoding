@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Povežite se s primerkom Photon",
+        "description": "Povežite Home Assistant z obstoječim strežnikom za geokodiranje Photon (javnim ali samostojnim).",
+        "data": {
+          "base_url": "URL strežnika Photon",
+          "language": "Prednostni jezik",
+          "radius": "Radij iskanja (km)",
+          "tracked_entities": "Sledena oseba/Entitete sledilnika naprav",
+          "scan_interval": "Interval posodabljanja (sekunde)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Vnesite veljaven http:// ali https:// URL.",
+      "cannot_connect": "Ni mogoče doseči konfiguriranega primerka Photon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti fotonskega geokodiranja",
+        "data": {
+          "base_url": "URL strežnika Photon",
+          "language": "Prednostni jezik",
+          "radius": "Radij iskanja (km)",
+          "tracked_entities": "Sledena oseba/Entitete sledilnika naprav",
+          "scan_interval": "Interval posodabljanja (sekunde)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Vnesite veljaven http:// ali https:// URL.",
+      "cannot_connect": "Ni mogoče doseči konfiguriranega primerka Photon."
+    }
+  }
+}

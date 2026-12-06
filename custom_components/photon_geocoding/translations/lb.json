@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect zu Photon Instanz",
+        "description": "Connect Home Assistant mat engem existente Photon Geokodéierungsserver (ëffentlech oder selwer gehost).",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Preferenz Sprooch",
+          "radius": "Sichradius (km)",
+          "tracked_entities": "Verfollegt Persoun / Apparat Tracker Entitéiten",
+          "scan_interval": "Update Intervall (Sekonnen)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Gitt w.e.g. eng valabel http:// oder https:// URL un.",
+      "cannot_connect": "Kann net déi konfiguréiert Photon Instanz erreechen."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Photon Geocoding Optiounen",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Preferenz Sprooch",
+          "radius": "Sichradius (km)",
+          "tracked_entities": "Verfollegt Persoun / Apparat Tracker Entitéiten",
+          "scan_interval": "Update Intervall (Sekonnen)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Gitt w.e.g. eng valabel http:// oder https:// URL un.",
+      "cannot_connect": "Kann net déi konfiguréiert Photon Instanz erreechen."
+    }
+  }
+}

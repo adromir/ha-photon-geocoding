@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tengstu við Photon Instance",
+        "description": "Tengdu Home Assistant við núverandi Photon landkóðamiðlara (opinber eða sjálfhýst).",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Æskilegt tungumál",
+          "radius": "Leitarradíus (km)",
+          "tracked_entities": "Fylgd persóna / tæki rekja spor einhvers",
+          "scan_interval": "Uppfærslubil (sekúndur)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Vinsamlegast sláðu inn gilda http:// eða https:// vefslóð.",
+      "cannot_connect": "Ekki er hægt að ná í stillta Photon tilvikið."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Photon geocoding valkostir",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Æskilegt tungumál",
+          "radius": "Leitarradíus (km)",
+          "tracked_entities": "Fylgd persóna / tæki rekja spor einhvers",
+          "scan_interval": "Uppfærslubil (sekúndur)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Vinsamlegast sláðu inn gilda http:// eða https:// vefslóð.",
+      "cannot_connect": "Ekki er hægt að ná í stillta Photon tilvikið."
+    }
+  }
+}

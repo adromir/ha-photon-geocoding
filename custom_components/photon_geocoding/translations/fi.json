@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yhdistä Photon Instanceen",
+        "description": "Yhdistä Home Assistant olemassa olevaan Photon-geokoodauspalvelimeen (julkinen tai itse isännöity).",
+        "data": {
+          "base_url": "Photon-palvelimen URL-osoite",
+          "language": "Ensisijainen kieli",
+          "radius": "Haun säde (km)",
+          "tracked_entities": "Seuratut henkilö-/laiteseurantayksiköt",
+          "scan_interval": "Päivitysväli (sekuntia)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Anna kelvollinen http:// tai https:// URL-osoite.",
+      "cannot_connect": "Ei saada yhteyttä määritettyyn Photon-instanssiin."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Fotonien geokoodausvaihtoehdot",
+        "data": {
+          "base_url": "Photon-palvelimen URL-osoite",
+          "language": "Ensisijainen kieli",
+          "radius": "Haun säde (km)",
+          "tracked_entities": "Seuratut henkilö-/laiteseurantayksiköt",
+          "scan_interval": "Päivitysväli (sekuntia)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Anna kelvollinen http:// tai https:// URL-osoite.",
+      "cannot_connect": "Ei saada yhteyttä määritettyyn Photon-instanssiin."
+    }
+  }
+}

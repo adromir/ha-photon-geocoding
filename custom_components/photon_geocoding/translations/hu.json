@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Csatlakozzon a Photon Példányhoz",
+        "description": "Csatlakoztassa az Otthoni asszisztenst egy meglévő Photon geokódoló szerverhez (nyilvános vagy saját üzemeltetésű).",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Preferált nyelv",
+          "radius": "Keresési sugár (km)",
+          "tracked_entities": "Nyomon követett személy/eszközkövető entitások",
+          "scan_interval": "Frissítési időköz (másodperc)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Adjon meg egy érvényes http:// vagy https:// URL-t.",
+      "cannot_connect": "Nem érhető el a konfigurált Photon példány."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Foton geokódolási lehetőségek",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Preferált nyelv",
+          "radius": "Keresési sugár (km)",
+          "tracked_entities": "Nyomon követett személy/eszközkövető entitások",
+          "scan_interval": "Frissítési időköz (másodperc)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Adjon meg egy érvényes http:// vagy https:// URL-t.",
+      "cannot_connect": "Nem érhető el a konfigurált Photon példány."
+    }
+  }
+}

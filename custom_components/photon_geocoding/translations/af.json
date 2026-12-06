@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Koppel aan Photon Instance",
+        "description": "Koppel Home Assistant aan 'n bestaande Photon-geokoderingbediener (openbaar of self-gehuisves).",
+        "data": {
+          "base_url": "Fotonbediener URL",
+          "language": "Voorkeurtaal",
+          "radius": "Soek radius (km)",
+          "tracked_entities": "Nagespoorde persoon / toestelopspoorder-entiteite",
+          "scan_interval": "Opdateringsinterval (sekondes)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Voer asseblief 'n geldige http:// of https:// URL in.",
+      "cannot_connect": "Kan nie die gekonfigureerde Photon-instansie bereik nie."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Foton geokodering opsies",
+        "data": {
+          "base_url": "Fotonbediener URL",
+          "language": "Voorkeurtaal",
+          "radius": "Soek radius (km)",
+          "tracked_entities": "Nagespoorde persoon / toestelopspoorder-entiteite",
+          "scan_interval": "Opdateringsinterval (sekondes)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Voer asseblief 'n geldige http:// of https:// URL in.",
+      "cannot_connect": "Kan nie die gekonfigureerde Photon-instansie bereik nie."
+    }
+  }
+}

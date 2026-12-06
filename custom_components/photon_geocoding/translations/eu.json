@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Konektatu Photon Instantziara",
+        "description": "Konektatu Home Assistant lehendik dagoen Photon geokodetze zerbitzari batera (publikoa edo auto-ostatatua).",
+        "data": {
+          "base_url": "Photon zerbitzariaren URLa",
+          "language": "Lehenetsitako hizkuntza",
+          "radius": "Bilaketa-erradioa (km)",
+          "tracked_entities": "Jarraitutako pertsona / gailuen jarraipenaren entitateak",
+          "scan_interval": "Eguneratzeko tartea (segundoak)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Mesedez, sartu baliozko http:// edo https:// URL bat.",
+      "cannot_connect": "Ezin da konfiguratutako Photon instantziara iritsi."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Foton geokodetze aukerak",
+        "data": {
+          "base_url": "Photon zerbitzariaren URLa",
+          "language": "Lehenetsitako hizkuntza",
+          "radius": "Bilaketa-erradioa (km)",
+          "tracked_entities": "Jarraitutako pertsona / gailuen jarraipenaren entitateak",
+          "scan_interval": "Eguneratzeko tartea (segundoak)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Mesedez, sartu baliozko http:// edo https:// URL bat.",
+      "cannot_connect": "Ezin da konfiguratutako Photon instantziara iritsi."
+    }
+  }
+}

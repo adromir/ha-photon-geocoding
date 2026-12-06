@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hubungkan ke Instans Foton",
+        "description": "Hubungkan Home Assistant ke server geocoding Foton yang ada (publik atau dihosting sendiri).",
+        "data": {
+          "base_url": "URL Server Foton",
+          "language": "Bahasa Pilihan",
+          "radius": "Radius Pencarian (km)",
+          "tracked_entities": "Entitas Pelacak Orang/Perangkat yang Dilacak",
+          "scan_interval": "Interval Pembaruan (detik)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Silakan masukkan URL http:// atau https:// yang valid.",
+      "cannot_connect": "Tidak dapat menjangkau instans Foton yang dikonfigurasi."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsi Geocoding Foton",
+        "data": {
+          "base_url": "URL Server Foton",
+          "language": "Bahasa Pilihan",
+          "radius": "Radius Pencarian (km)",
+          "tracked_entities": "Entitas Pelacak Orang/Perangkat yang Dilacak",
+          "scan_interval": "Interval Pembaruan (detik)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Silakan masukkan URL http:// atau https:// yang valid.",
+      "cannot_connect": "Tidak dapat menjangkau instans Foton yang dikonfigurasi."
+    }
+  }
+}

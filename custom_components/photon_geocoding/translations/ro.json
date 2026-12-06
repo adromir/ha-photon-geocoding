@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conectați-vă la Photon Instance",
+        "description": "Conectați Home Assistant la un server de geocodare Photon existent (public sau auto-găzduit).",
+        "data": {
+          "base_url": "Adresa URL a serverului foton",
+          "language": "Limba preferată",
+          "radius": "Raza de căutare (km)",
+          "tracked_entities": "Persoană urmărită/Entități de urmărire a dispozitivului",
+          "scan_interval": "Interval de actualizare (secunde)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Vă rugăm să introduceți o adresă URL validă http:// sau https://.",
+      "cannot_connect": "Nu se poate ajunge la instanța Photon configurată."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opțiuni de geocodare fotonică",
+        "data": {
+          "base_url": "Adresa URL a serverului foton",
+          "language": "Limba preferată",
+          "radius": "Raza de căutare (km)",
+          "tracked_entities": "Persoană urmărită/Entități de urmărire a dispozitivului",
+          "scan_interval": "Interval de actualizare (secunde)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Vă rugăm să introduceți o adresă URL validă http:// sau https://.",
+      "cannot_connect": "Nu se poate ajunge la instanța Photon configurată."
+    }
+  }
+}

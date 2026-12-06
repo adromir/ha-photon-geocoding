@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Izveidojiet savienojumu ar Photon Instance",
+        "description": "Savienojiet Home Assistant ar esošu Photon ģeokodēšanas serveri (publisku vai pašu mitinātu).",
+        "data": {
+          "base_url": "Fotonu servera URL",
+          "language": "Vēlamā valoda",
+          "radius": "Meklēšanas rādiuss (km)",
+          "tracked_entities": "Izsekotās personas/ierīču izsekošanas entītijas",
+          "scan_interval": "Atjaunināšanas intervāls (sekundēs)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Lūdzu, ievadiet derīgu http:// vai https:// URL.",
+      "cannot_connect": "Nevar sasniegt konfigurēto Photon gadījumu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Fotonu ģeokodēšanas iespējas",
+        "data": {
+          "base_url": "Fotonu servera URL",
+          "language": "Vēlamā valoda",
+          "radius": "Meklēšanas rādiuss (km)",
+          "tracked_entities": "Izsekotās personas/ierīču izsekošanas entītijas",
+          "scan_interval": "Atjaunināšanas intervāls (sekundēs)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Lūdzu, ievadiet derīgu http:// vai https:// URL.",
+      "cannot_connect": "Nevar sasniegt konfigurēto Photon gadījumu."
+    }
+  }
+}

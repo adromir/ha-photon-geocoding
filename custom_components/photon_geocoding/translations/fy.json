@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ferbine mei Photon Instance",
+        "description": "Ferbine Home Assistant mei in besteande Photon-geokodearjen-tsjinner (iepenbier as sels-hosted).",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Foarkarstaal",
+          "radius": "Sykje radius (km)",
+          "tracked_entities": "Tracked persoan / Device Tracker Entiteiten",
+          "scan_interval": "Update ynterval (sekonden)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Fier in jildich http:// of https:// URL yn.",
+      "cannot_connect": "It ynstelde Photon-eksimplaar kin net berikke."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Photon Geokodearring Opsjes",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Foarkarstaal",
+          "radius": "Sykje radius (km)",
+          "tracked_entities": "Tracked persoan / Device Tracker Entiteiten",
+          "scan_interval": "Update ynterval (sekonden)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Fier in jildich http:// of https:// URL yn.",
+      "cannot_connect": "It ynstelde Photon-eksimplaar kin net berikke."
+    }
+  }
+}

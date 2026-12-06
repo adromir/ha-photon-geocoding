@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conecte-se à instância do Photon",
+        "description": "Conecte o Home Assistant a um servidor de geocodificação Photon existente (público ou auto-hospedado).",
+        "data": {
+          "base_url": "URL do servidor Photon",
+          "language": "Idioma preferido",
+          "radius": "Raio de pesquisa (km)",
+          "tracked_entities": "Entidades rastreadoras de pessoas/dispositivos rastreados",
+          "scan_interval": "Intervalo de atualização (segundos)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Insira um URL http:// ou https:// válido.",
+      "cannot_connect": "Não foi possível acessar a instância configurada do Photon."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opções de geocodificação de fótons",
+        "data": {
+          "base_url": "URL do servidor Photon",
+          "language": "Idioma preferido",
+          "radius": "Raio de pesquisa (km)",
+          "tracked_entities": "Entidades rastreadoras de pessoas/dispositivos rastreados",
+          "scan_interval": "Intervalo de atualização (segundos)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Insira um URL http:// ou https:// válido.",
+      "cannot_connect": "Não foi possível acessar a instância configurada do Photon."
+    }
+  }
+}

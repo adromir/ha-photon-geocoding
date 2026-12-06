@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kết nối với phiên bản Photon",
+        "description": "Kết nối Home Assistant với máy chủ mã hóa địa lý Photon hiện có (công khai hoặc tự lưu trữ).",
+        "data": {
+          "base_url": "URL máy chủ Photon",
+          "language": "Ngôn ngữ ưa thích",
+          "radius": "Bán kính tìm kiếm (km)",
+          "tracked_entities": "Người được theo dõi / Thực thể theo dõi thiết bị",
+          "scan_interval": "Khoảng thời gian cập nhật (giây)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Vui lòng nhập URL http:// hoặc https:// hợp lệ.",
+      "cannot_connect": "Không thể truy cập phiên bản Photon đã định cấu hình."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tùy chọn mã hóa địa lý Photon",
+        "data": {
+          "base_url": "URL máy chủ Photon",
+          "language": "Ngôn ngữ ưa thích",
+          "radius": "Bán kính tìm kiếm (km)",
+          "tracked_entities": "Người được theo dõi / Thực thể theo dõi thiết bị",
+          "scan_interval": "Khoảng thời gian cập nhật (giây)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Vui lòng nhập URL http:// hoặc https:// hợp lệ.",
+      "cannot_connect": "Không thể truy cập phiên bản Photon đã định cấu hình."
+    }
+  }
+}

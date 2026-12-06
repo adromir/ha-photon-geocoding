@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ühendage Photon Instance'iga",
+        "description": "Ühendage Home Assistant olemasoleva Photoni geokodeerimisserveriga (avalik või ise hostitud).",
+        "data": {
+          "base_url": "Photoni serveri URL",
+          "language": "Eelistatud keel",
+          "radius": "Otsingu raadius (km)",
+          "tracked_entities": "Jälgitavad isikud/seadmete jälgimisüksused",
+          "scan_interval": "Värskendusintervall (sekundites)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Sisestage kehtiv http:// või https:// URL.",
+      "cannot_connect": "Konfigureeritud Photoni eksemplariga ei saa ühendust."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Fotoni geokodeerimise valikud",
+        "data": {
+          "base_url": "Photoni serveri URL",
+          "language": "Eelistatud keel",
+          "radius": "Otsingu raadius (km)",
+          "tracked_entities": "Jälgitavad isikud/seadmete jälgimisüksused",
+          "scan_interval": "Värskendusintervall (sekundites)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Sisestage kehtiv http:// või https:// URL.",
+      "cannot_connect": "Konfigureeritud Photoni eksemplariga ei saa ühendust."
+    }
+  }
+}

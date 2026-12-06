@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Připojte se k instanci Photonu",
+        "description": "Připojte Home Assistant ke stávajícímu serveru geokódování Photon (veřejnému nebo hostovanému).",
+        "data": {
+          "base_url": "Adresa URL serveru Photon",
+          "language": "Preferovaný jazyk",
+          "radius": "Poloměr vyhledávání (km)",
+          "tracked_entities": "Sledované osoby / entity sledování zařízení",
+          "scan_interval": "Interval aktualizace (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Zadejte prosím platnou adresu URL http:// nebo https://.",
+      "cannot_connect": "Nelze se dostat k nakonfigurované instanci Photonu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti geokódování fotonů",
+        "data": {
+          "base_url": "Adresa URL serveru Photon",
+          "language": "Preferovaný jazyk",
+          "radius": "Poloměr vyhledávání (km)",
+          "tracked_entities": "Sledované osoby / entity sledování zařízení",
+          "scan_interval": "Interval aktualizace (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Zadejte prosím platnou adresu URL http:// nebo https://.",
+      "cannot_connect": "Nelze se dostat k nakonfigurované instanci Photonu."
+    }
+  }
+}

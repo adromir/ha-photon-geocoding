@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Photon Instance",
+        "description": "Connect Home Assistant to an existing Photon geocoding server (public or self-hosted).",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Preferred Language",
+          "radius": "Search Radius (km)",
+          "tracked_entities": "Tracked Person / Device Tracker Entities",
+          "scan_interval": "Update Interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Please enter a valid http:// or https:// URL.",
+      "cannot_connect": "Unable to reach the configured Photon instance."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Photon Geocoding Options",
+        "data": {
+          "base_url": "Photon Server URL",
+          "language": "Preferred Language",
+          "radius": "Search Radius (km)",
+          "tracked_entities": "Tracked Person / Device Tracker Entities",
+          "scan_interval": "Update Interval (seconds)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Please enter a valid http:// or https:// URL.",
+      "cannot_connect": "Unable to reach the configured Photon instance."
+    }
+  }
+}

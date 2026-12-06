@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Pripojte sa k inštancii fotónu",
+        "description": "Pripojte Home Assistant k existujúcemu serveru geokódovania Photon (verejnému alebo hosťovanému).",
+        "data": {
+          "base_url": "Adresa URL servera Photon",
+          "language": "Preferovaný jazyk",
+          "radius": "Polomer vyhľadávania (km)",
+          "tracked_entities": "Sledované osoby / entity sledovania zariadenia",
+          "scan_interval": "Interval aktualizácie (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Zadajte platnú adresu URL http:// alebo https://.",
+      "cannot_connect": "Nedá sa dosiahnuť nakonfigurovaná inštancia Photonu."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti geokódovania fotónov",
+        "data": {
+          "base_url": "Adresa URL servera Photon",
+          "language": "Preferovaný jazyk",
+          "radius": "Polomer vyhľadávania (km)",
+          "tracked_entities": "Sledované osoby / entity sledovania zariadenia",
+          "scan_interval": "Interval aktualizácie (sekundy)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Zadajte platnú adresu URL http:// alebo https://.",
+      "cannot_connect": "Nedá sa dosiahnuť nakonfigurovaná inštancia Photonu."
+    }
+  }
+}

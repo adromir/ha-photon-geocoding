@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Konekti al Photon Instance",
+        "description": "Konekti Hejman Asistanton al ekzistanta Photon-geokoda servilo (publika aŭ memgastigita).",
+        "data": {
+          "base_url": "URL de Photon Server",
+          "language": "Preferata Lingvo",
+          "radius": "Serĉradiuso (km)",
+          "tracked_entities": "Spurita Persono / Aparato Spurilo Entoj",
+          "scan_interval": "Ĝisdatiga Intervalo (sekundoj)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Bonvolu enigi validan http:// aŭ https:// URL.",
+      "cannot_connect": "Ne eblas atingi la agordita Photon-instanco."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Fotonaj Geokodaj Opcioj",
+        "data": {
+          "base_url": "URL de Photon Server",
+          "language": "Preferata Lingvo",
+          "radius": "Serĉradiuso (km)",
+          "tracked_entities": "Spurita Persono / Aparato Spurilo Entoj",
+          "scan_interval": "Ĝisdatiga Intervalo (sekundoj)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Bonvolu enigi validan http:// aŭ https:// URL.",
+      "cannot_connect": "Ne eblas atingi la agordita Photon-instanco."
+    }
+  }
+}

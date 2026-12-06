@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Stellen Sie eine Verbindung zur Photon-Instanz her",
+        "description": "Verbinden Sie Home Assistant mit einem vorhandenen Photon-Geokodierungsserver (öffentlich oder selbst gehostet).",
+        "data": {
+          "base_url": "Photon-Server-URL",
+          "language": "Bevorzugte Sprache",
+          "radius": "Suchradius (km)",
+          "tracked_entities": "Verfolgte Personen-/Geräte-Tracker-Entitäten",
+          "scan_interval": "Aktualisierungsintervall (Sekunden)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Bitte geben Sie eine gültige http://- oder https://-URL ein.",
+      "cannot_connect": "Die konfigurierte Photon-Instanz kann nicht erreicht werden."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Photonen-Geokodierungsoptionen",
+        "data": {
+          "base_url": "Photon-Server-URL",
+          "language": "Bevorzugte Sprache",
+          "radius": "Suchradius (km)",
+          "tracked_entities": "Verfolgte Personen-/Geräte-Tracker-Entitäten",
+          "scan_interval": "Aktualisierungsintervall (Sekunden)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Bitte geben Sie eine gültige http://- oder https://-URL ein.",
+      "cannot_connect": "Die konfigurierte Photon-Instanz kann nicht erreicht werden."
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conéctese á instancia de Photon",
+        "description": "Conecta Home Assistant a un servidor de xeocodificación Photon existente (público ou autoaloxado).",
+        "data": {
+          "base_url": "URL do servidor de fotons",
+          "language": "Idioma preferente",
+          "radius": "Raio de busca (km)",
+          "tracked_entities": "Entidades de seguimento de persoas/dispositivos rastrexadas",
+          "scan_interval": "Intervalo de actualización (segundos)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Introduza un URL http:// ou https:// válido.",
+      "cannot_connect": "Non se pode acceder á instancia de Photon configurada."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcións de xeocodificación de fotóns",
+        "data": {
+          "base_url": "URL do servidor de fotons",
+          "language": "Idioma preferente",
+          "radius": "Raio de busca (km)",
+          "tracked_entities": "Entidades de seguimento de persoas/dispositivos rastrexadas",
+          "scan_interval": "Intervalo de actualización (segundos)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Introduza un URL http:// ou https:// válido.",
+      "cannot_connect": "Non se pode acceder á instancia de Photon configurada."
+    }
+  }
+}

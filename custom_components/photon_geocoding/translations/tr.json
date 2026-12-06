@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Photon Örneğine Bağlan",
+        "description": "Home Assistant'ı mevcut bir Photon coğrafi kodlama sunucusuna (genel veya kendi kendine barındırılan) bağlayın.",
+        "data": {
+          "base_url": "Foton Sunucusu URL'si",
+          "language": "Tercih Edilen Dil",
+          "radius": "Arama Yarıçapı (km)",
+          "tracked_entities": "Takip Edilen Kişi / Cihaz Takip Edici Varlıklar",
+          "scan_interval": "Güncelleme Aralığı (saniye)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Lütfen geçerli bir http:// veya https:// URL'si girin.",
+      "cannot_connect": "Yapılandırılmış Photon örneğine ulaşılamıyor."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Foton Coğrafi Kodlama Seçenekleri",
+        "data": {
+          "base_url": "Foton Sunucusu URL'si",
+          "language": "Tercih Edilen Dil",
+          "radius": "Arama Yarıçapı (km)",
+          "tracked_entities": "Takip Edilen Kişi / Cihaz Takip Edici Varlıklar",
+          "scan_interval": "Güncelleme Aralığı (saniye)"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "Lütfen geçerli bir http:// veya https:// URL'si girin.",
+      "cannot_connect": "Yapılandırılmış Photon örneğine ulaşılamıyor."
+    }
+  }
+}
