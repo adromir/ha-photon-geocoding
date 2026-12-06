@@ -1,0 +1,63 @@
+reverse:
+  name: Reverse Geocode
+  description: Resolve GPS coordinates into a formatted address using the external Photon instance.
+  fields:
+    latitude:
+      name: Latitude
+      description: WGS84 latitude.
+      required: true
+      selector:
+        number:
+          min: -90
+          max: 90
+          step: any
+    longitude:
+      name: Longitude
+      description: WGS84 longitude.
+      required: true
+      selector:
+        number:
+          min: -180
+          max: 180
+          step: any
+    language:
+      name: Language
+      description: Optional language override (e.g. de, en, id).
+      required: false
+      selector:
+        text:
+    radius:
+      name: Search Radius (km)
+      description: Optional search radius in kilometers.
+      required: false
+      selector:
+        number:
+          min: 0.1
+          max: 50
+          step: 0.1
+
+forward:
+  name: Forward Geocode
+  description: Resolve an address or place name into coordinates using the external Photon instance.
+  fields:
+    query:
+      name: Query
+      description: Address, street, city, or place name to search.
+      required: true
+      selector:
+        text:
+    language:
+      name: Language
+      description: Optional language override (e.g. de, en, id).
+      required: false
+      selector:
+        text:
+    limit:
+      name: Max Results
+      description: Maximum number of results (1-20).
+      required: false
+      default: 5
+      selector:
+        number:
+          min: 1
+          max: 20

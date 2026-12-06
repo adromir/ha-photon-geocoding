@@ -1,0 +1,12 @@
+{
+  "domain": "photon_geocoding",
+  "name": "Photon Geocoding",
+  "codeowners": ["@adromir"],
+  "config_flow": true,
+  "documentation": "https://github.com/adromir/ha-photon-geocoding",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/adromir/ha-photon-geocoding/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
